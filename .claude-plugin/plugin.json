@@ -1,0 +1,27 @@
+{
+  "name": "stack-radar",
+  "version": "2.2.0",
+  "description": "Full-stack audit: scan code dependencies AND development tools. Detects your tech stack, scans for CVEs, researches modern alternatives with live data, recommends what to switch/evaluate/keep, and generates migration code previews.",
+  "author": {
+    "name": "zineelena9-rgb"
+  },
+  "homepage": "https://github.com/zineelena9-rgb/stack-radar",
+  "repository": "https://github.com/zineelena9-rgb/stack-radar",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "developer-tools",
+    "tech-stack",
+    "dependency-analysis",
+    "code-quality",
+    "npm",
+    "pypi",
+    "python",
+    "typescript",
+    "javascript",
+    "migration",
+    "best-practices",
+    "tooling",
+    "modernization"
+  ]
+}
